@@ -1,40 +1,344 @@
 [
-{"code":"11","name":"Aceh","latitude":"4.22572858","longitude":"96.91187409"},
-{"code":"12","name":"Sumatera Utara","latitude":"2.18843798","longitude":"99.05805718"},
-{"code":"13","name":"Sumatera Barat","latitude":"-0.84852175","longitude":"100.46541731"},
-{"code":"14","name":"Riau","latitude":"0.50874448","longitude":"101.81497001"},
-{"code":"15","name":"Jambi","latitude":"-1.69880054","longitude":"102.71589132"},
-{"code":"16","name":"Sumatera Selatan","latitude":"-3.21269618","longitude":"104.17033311"},
-{"code":"17","name":"Bengkulu","latitude":"-3.55631935","longitude":"102.34247132"},
-{"code":"18","name":"Lampung","latitude":"-4.91731482","longitude":"105.02166076"},
-{"code":"19","name":"Kepulauan Bangka Belitung","latitude":"-2.44993570","longitude":"106.55613968"},
-{"code":"21","name":"Kepulauan Riau","latitude":"1.48100321","longitude":"105.40492588"},
-{"code":"31","name":"Daerah Khusus Ibukota Jakarta","latitude":"-6.19904854","longitude":"106.83437825"},
-{"code":"32","name":"Jawa Barat","latitude":"-6.92063136","longitude":"107.60331919"},
-{"code":"33","name":"Jawa Tengah","latitude":"-7.25939227","longitude":"110.20148818"},
-{"code":"34","name":"Daerah Istimewa Yogyakarta","latitude":"-7.89492127","longitude":"110.44558811"},
-{"code":"35","name":"Jawa Timur","latitude":"-7.71938348","longitude":"112.73244037"},
-{"code":"36","name":"Banten","latitude":"-6.45613280","longitude":"106.10895696"},
-{"code":"51","name":"Bali","latitude":"-8.36976970","longitude":"115.13167542"},
-{"code":"52","name":"Nusa Tenggara Barat","latitude":"-8.60660917","longitude":"117.50762094"},
-{"code":"53","name":"Nusa Tenggara Timur","latitude":"-9.26042098","longitude":"122.18182952"},
-{"code":"61","name":"Kalimantan Barat","latitude":"-0.08652372","longitude":"111.12076049"},
-{"code":"62","name":"Kalimantan Tengah","latitude":"-1.60615376","longitude":"113.41627459"},
-{"code":"63","name":"Kalimantan Selatan","latitude":"-3.48428797","longitude":"114.83393620"},
-{"code":"64","name":"Kalimantan Timur","latitude":"0.45468859","longitude":"116.45094318"},
-{"code":"65","name":"Kalimantan Utara","latitude":"2.91502510","longitude":"116.24567930"},
-{"code":"71","name":"Sulawesi Utara","latitude":"1.26112007","longitude":"124.52273057"},
-{"code":"72","name":"Sulawesi Tengah","latitude":"-1.01794879","longitude":"121.20690428"},
-{"code":"73","name":"Sulawesi Selatan","latitude":"-3.73405947","longitude":"120.16108813"},
-{"code":"74","name":"Sulawesi Tenggara","latitude":"-4.13646115","longitude":"122.07459069"},
-{"code":"75","name":"Gorontalo","latitude":"0.68630186","longitude":"122.37570455"},
-{"code":"76","name":"Sulawesi Barat","latitude":"-2.46557415","longitude":"119.34743477"},
-{"code":"81","name":"Maluku","latitude":"-4.73814636","longitude":"129.84017376"},
-{"code":"82","name":"Maluku Utara","latitude":"0.21161515","longitude":"127.54213574"},
-{"code":"91","name":"Papua","latitude":"-2.61787803","longitude":"138.53215602"},
-{"code":"92","name":"Papua Barat","latitude":"-2.65403918","longitude":"133.64947782"},
-{"code":"93","name":"Papua Selatan","latitude":"-6.68006368","longitude":"139.54696287"},
-{"code":"94","name":"Papua Tengah","latitude":"-3.90333033","longitude":"136.64416654"},
-{"code":"95","name":"Papua Pegunungan","latitude":"-4.26944419","longitude":"139.49860572"},
-{"code":"96","name":"Papua Barat Daya","latitude":"-1.12383650","longitude":"131.95465347"}
+  {
+    "id": 1,
+    "country_id": 102,
+    "code": "11",
+    "country_code": "ID",
+    "name": "Aceh",
+    "latitude": 4.22572858,
+    "longitude": 96.91187409
+  },
+  {
+    "id": 2,
+    "country_id": 102,
+    "code": "12",
+    "country_code": "ID",
+    "name": "Sumatera Utara",
+    "latitude": 2.18843798,
+    "longitude": 99.05805718
+  },
+  {
+    "id": 3,
+    "country_id": 102,
+    "code": "13",
+    "country_code": "ID",
+    "name": "Sumatera Barat",
+    "latitude": -0.84852175,
+    "longitude": 100.46541731
+  },
+  {
+    "id": 4,
+    "country_id": 102,
+    "code": "14",
+    "country_code": "ID",
+    "name": "Riau",
+    "latitude": 0.50874448,
+    "longitude": 101.81497001
+  },
+  {
+    "id": 5,
+    "country_id": 102,
+    "code": "15",
+    "country_code": "ID",
+    "name": "Jambi",
+    "latitude": -1.69880054,
+    "longitude": 102.71589132
+  },
+  {
+    "id": 6,
+    "country_id": 102,
+    "code": "16",
+    "country_code": "ID",
+    "name": "Sumatera Selatan",
+    "latitude": -3.21269618,
+    "longitude": 104.17033311
+  },
+  {
+    "id": 7,
+    "country_id": 102,
+    "code": "17",
+    "country_code": "ID",
+    "name": "Bengkulu",
+    "latitude": -3.55631935,
+    "longitude": 102.34247132
+  },
+  {
+    "id": 8,
+    "country_id": 102,
+    "code": "18",
+    "country_code": "ID",
+    "name": "Lampung",
+    "latitude": -4.91731482,
+    "longitude": 105.02166076
+  },
+  {
+    "id": 9,
+    "country_id": 102,
+    "code": "19",
+    "country_code": "ID",
+    "name": "Kepulauan Bangka Belitung",
+    "latitude": -2.4499357,
+    "longitude": 106.55613968
+  },
+  {
+    "id": 10,
+    "country_id": 102,
+    "code": "21",
+    "country_code": "ID",
+    "name": "Kepulauan Riau",
+    "latitude": 1.48100321,
+    "longitude": 105.40492588
+  },
+  {
+    "id": 11,
+    "country_id": 102,
+    "code": "31",
+    "country_code": "ID",
+    "name": "Daerah Khusus Ibukota Jakarta",
+    "latitude": -6.19904854,
+    "longitude": 106.83437825
+  },
+  {
+    "id": 12,
+    "country_id": 102,
+    "code": "32",
+    "country_code": "ID",
+    "name": "Jawa Barat",
+    "latitude": -6.92063136,
+    "longitude": 107.60331919
+  },
+  {
+    "id": 13,
+    "country_id": 102,
+    "code": "33",
+    "country_code": "ID",
+    "name": "Jawa Tengah",
+    "latitude": -7.25939227,
+    "longitude": 110.20148818
+  },
+  {
+    "id": 14,
+    "country_id": 102,
+    "code": "34",
+    "country_code": "ID",
+    "name": "Daerah Istimewa Yogyakarta",
+    "latitude": -7.89492127,
+    "longitude": 110.44558811
+  },
+  {
+    "id": 15,
+    "country_id": 102,
+    "code": "35",
+    "country_code": "ID",
+    "name": "Jawa Timur",
+    "latitude": -7.71938348,
+    "longitude": 112.73244037
+  },
+  {
+    "id": 16,
+    "country_id": 102,
+    "code": "36",
+    "country_code": "ID",
+    "name": "Banten",
+    "latitude": -6.4561328,
+    "longitude": 106.10895696
+  },
+  {
+    "id": 17,
+    "country_id": 102,
+    "code": "51",
+    "country_code": "ID",
+    "name": "Bali",
+    "latitude": -8.3697697,
+    "longitude": 115.13167542
+  },
+  {
+    "id": 18,
+    "country_id": 102,
+    "code": "52",
+    "country_code": "ID",
+    "name": "Nusa Tenggara Barat",
+    "latitude": -8.60660917,
+    "longitude": 117.50762094
+  },
+  {
+    "id": 19,
+    "country_id": 102,
+    "code": "53",
+    "country_code": "ID",
+    "name": "Nusa Tenggara Timur",
+    "latitude": -9.26042098,
+    "longitude": 122.18182952
+  },
+  {
+    "id": 20,
+    "country_id": 102,
+    "code": "61",
+    "country_code": "ID",
+    "name": "Kalimantan Barat",
+    "latitude": -0.08652372,
+    "longitude": 111.12076049
+  },
+  {
+    "id": 21,
+    "country_id": 102,
+    "code": "62",
+    "country_code": "ID",
+    "name": "Kalimantan Tengah",
+    "latitude": -1.60615376,
+    "longitude": 113.41627459
+  },
+  {
+    "id": 22,
+    "country_id": 102,
+    "code": "63",
+    "country_code": "ID",
+    "name": "Kalimantan Selatan",
+    "latitude": -3.48428797,
+    "longitude": 114.8339362
+  },
+  {
+    "id": 23,
+    "country_id": 102,
+    "code": "64",
+    "country_code": "ID",
+    "name": "Kalimantan Timur",
+    "latitude": 0.45468859,
+    "longitude": 116.45094318
+  },
+  {
+    "id": 24,
+    "country_id": 102,
+    "code": "65",
+    "country_code": "ID",
+    "name": "Kalimantan Utara",
+    "latitude": 2.9150251,
+    "longitude": 116.2456793
+  },
+  {
+    "id": 25,
+    "country_id": 102,
+    "code": "71",
+    "country_code": "ID",
+    "name": "Sulawesi Utara",
+    "latitude": 1.26112007,
+    "longitude": 124.52273057
+  },
+  {
+    "id": 26,
+    "country_id": 102,
+    "code": "72",
+    "country_code": "ID",
+    "name": "Sulawesi Tengah",
+    "latitude": -1.01794879,
+    "longitude": 121.20690428
+  },
+  {
+    "id": 27,
+    "country_id": 102,
+    "code": "73",
+    "country_code": "ID",
+    "name": "Sulawesi Selatan",
+    "latitude": -3.73405947,
+    "longitude": 120.16108813
+  },
+  {
+    "id": 28,
+    "country_id": 102,
+    "code": "74",
+    "country_code": "ID",
+    "name": "Sulawesi Tenggara",
+    "latitude": -4.13646115,
+    "longitude": 122.07459069
+  },
+  {
+    "id": 29,
+    "country_id": 102,
+    "code": "75",
+    "country_code": "ID",
+    "name": "Gorontalo",
+    "latitude": 0.68630186,
+    "longitude": 122.37570455
+  },
+  {
+    "id": 30,
+    "country_id": 102,
+    "code": "76",
+    "country_code": "ID",
+    "name": "Sulawesi Barat",
+    "latitude": -2.46557415,
+    "longitude": 119.34743477
+  },
+  {
+    "id": 31,
+    "country_id": 102,
+    "code": "81",
+    "country_code": "ID",
+    "name": "Maluku",
+    "latitude": -4.73814636,
+    "longitude": 129.84017376
+  },
+  {
+    "id": 32,
+    "country_id": 102,
+    "code": "82",
+    "country_code": "ID",
+    "name": "Maluku Utara",
+    "latitude": 0.21161515,
+    "longitude": 127.54213574
+  },
+  {
+    "id": 33,
+    "country_id": 102,
+    "code": "91",
+    "country_code": "ID",
+    "name": "Papua",
+    "latitude": -2.61787803,
+    "longitude": 138.53215602
+  },
+  {
+    "id": 34,
+    "country_id": 102,
+    "code": "92",
+    "country_code": "ID",
+    "name": "Papua Barat",
+    "latitude": -2.65403918,
+    "longitude": 133.64947782
+  },
+  {
+    "id": 35,
+    "country_id": 102,
+    "code": "93",
+    "country_code": "ID",
+    "name": "Papua Selatan",
+    "latitude": -6.68006368,
+    "longitude": 139.54696287
+  },
+  {
+    "id": 36,
+    "country_id": 102,
+    "code": "94",
+    "country_code": "ID",
+    "name": "Papua Tengah",
+    "latitude": -3.90333033,
+    "longitude": 136.64416654
+  },
+  {
+    "id": 37,
+    "country_id": 102,
+    "code": "95",
+    "country_code": "ID",
+    "name": "Papua Pegunungan",
+    "latitude": -4.26944419,
+    "longitude": 139.49860572
+  },
+  {
+    "id": 38,
+    "country_id": 102,
+    "code": "96",
+    "country_code": "ID",
+    "name": "Papua Barat Daya",
+    "latitude": -1.1238365,
+    "longitude": 131.95465347
+  }
 ]
